@@ -1,0 +1,14 @@
+# Ignore environment variables
+.env
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore virtual environments (if using venv)
+venv/
+
+# Ignore SMS file
+SMS.py
+test.py
